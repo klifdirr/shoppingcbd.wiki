@@ -1,0 +1,7 @@
+In December 1979, the Soviet Union invaded Afghanistan to support a friendly government against insurgents. Leaders expected a short campaign; instead, they faced a decade-long guerrilla war that drained resources and morale. The miscalculation has been compared to reckless bets in a casino https://lucky88slots.com/ where an empire risked everything but failed to read the odds.
+
+The Soviets deployed nearly 120,000 troops, but the Mujahideen, supported by U.S., Pakistani, and Saudi aid, waged relentless resistance from mountain strongholds. Expert data shows that by 1989, over 15,000 Soviet soldiers had died, with estimates of Afghan civilian casualties ranging into the hundreds of thousands. Costs soared into the billions of rubles, contributing to economic stagnation back home.
+
+Declassified reports reveal that Soviet intelligence underestimated Afghan tribal dynamics and overestimated the loyalty of the Kabul government. Historians note striking parallels with America’s later difficulties in the same country. On Reddit, discussions often compare Afghanistan to “the graveyard of empires,” with one user writing: “The Soviets didn’t lose militarily — they bled out politically and economically.”
+
+The withdrawal in 1989 marked a turning point, eroding Soviet prestige and fueling unrest across the Eastern Bloc. Afghanistan showed that even superpowers can falter when strategy collides with terrain, culture, and resilience of local fighters.
