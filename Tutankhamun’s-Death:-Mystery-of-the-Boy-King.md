@@ -1,0 +1,7 @@
+Tutankhamun, the boy pharaoh who ruled Egypt from about 1332 to 1323 BCE, remains one of the most famous ancient figures, thanks to the discovery of his nearly intact tomb in 1922. Yet his sudden death at around age 18 continues to puzzle historians. Was it illness, accident, or murder? The uncertainty has been compared to a casino https://casinograndwest.co.za/ wager — endless speculation, high stakes, and no final answer.
+
+Expert studies using CT scans and DNA testing revealed that Tutankhamun suffered from malaria and congenital deformities, likely from inbreeding within the royal family. His fractured skull once suggested assassination, but modern analysis indicates it may have occurred after burial. A severe leg injury shortly before death, combined with infection and disease, could explain his demise.
+
+On social media, theories abound. TikTok videos about Tutankhamun’s “curse” gather millions of views, while Reddit debates whether political intrigue played a role, given the power struggles after his death. One user wrote: “He was less a king than a pawn in dynastic games.”
+
+Tutankhamun’s brief reign left little political legacy, but his tomb’s treasures reshaped archaeology and popular culture. His death remains a mystery that fuels fascination with ancient Egypt.
