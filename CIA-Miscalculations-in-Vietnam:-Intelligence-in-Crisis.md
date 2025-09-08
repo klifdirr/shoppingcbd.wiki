@@ -1,0 +1,9 @@
+During the Vietnam War, the CIA played a central role in shaping U.S. strategy, yet many of its judgments proved disastrously wrong. Analysts consistently underestimated the resilience of the Viet Cong and the North Vietnamese Army, while overestimating the strength of U.S.-backed South Vietnam. The intelligence failures resembled the missteps of gamblers in a casino https://bitkingzcasinoaustralia.com/ who misread the odds and doubled down on losing bets.
+
+One glaring error was the belief that bombing campaigns like Operation Rolling Thunder would cripple North Vietnam’s capacity and morale. Expert data shows that instead, North Vietnam’s industrial output recovered quickly, and supply lines through the Ho Chi Minh Trail remained active. The CIA also failed to anticipate the Tet Offensive of 1968, a nationwide surprise attack that shocked American public opinion even if it was a tactical defeat for the communists.
+
+Declassified reports highlight systemic flaws: pressure from policymakers led analysts to tailor conclusions, creating what later became known as “politicized intelligence.” Historian Mark Moyar argues that by the late 1960s, CIA reporting was “more optimistic than reality justified,” deepening the credibility gap between government and citizens.
+
+On social media, Vietnam War retrospectives attract millions of views. Reddit threads frequently cite CIA misjudgments as proof that intelligence agencies are vulnerable to the same biases as individuals. One user commented: “They weren’t lacking information — they just didn’t want to see the truth.”
+
+The legacy of these failures shaped reforms. After Vietnam, the CIA adopted stricter review processes, but the lesson endures: intelligence is only as strong as the willingness to confront inconvenient realities.
